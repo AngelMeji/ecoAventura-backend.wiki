@@ -8,7 +8,7 @@ Esta sección describe los pasos necesarios para instalar y ejecutar el backend 
 
 Antes de iniciar, es necesario contar con los siguientes elementos instalados:
 
-- PHP 8.x
+- PHP 8.3
 - Composer
 - Servidor local (XAMPP, Laragon o similar)
 - MySQL o MariaDB
