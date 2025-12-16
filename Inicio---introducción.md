@@ -1,81 +1,78 @@
-# **EcoAventura Risaralda**
+# **EcoAventura Risaralda – Backend**
 
-# **Descripción del proyecto**
+## **Descripción del Proyecto**
 
-El proyecto **EcoAventura Risaralda** consiste en el desarrollo de una plataforma web interactiva orientada a la promoción del ecoturismo sostenible en el departamento de Risaralda, Colombia. La plataforma busca conectar a turistas, viajeros y amantes de la naturaleza con experiencias auténticas de la región, ofreciendo información confiable y estructurada sobre destinos, rutas ecológicas, municipios y servicios turísticos sostenibles. El sitio web está diseñado con un enfoque centrado en la experiencia del usuario (UX), garantizando una navegación intuitiva, acceso rápido a la información y herramientas interactivas que faciliten la planificación de viajes ecológicos.
+El backend del proyecto **EcoAventura Risaralda** corresponde a la capa encargada de la lógica de negocio, la gestión de datos y la exposición de servicios mediante una API REST. Este repositorio concentra exclusivamente los componentes relacionados con el servidor, garantizando una correcta comunicación con el frontend y el acceso estructurado a la información del sistema. El backend soporta la plataforma de ecoturismo sostenible del departamento de Risaralda, permitiendo la administración y consulta de destinos ecoturísticos, rutas ecológicas, municipios y socios comerciales, bajo principios de escalabilidad, mantenibilidad y seguridad.
 
 ---
 
-# **Objetivo General**
+## **Objetivo General**
 
-Desarrollar una plataforma web que promueva el ecoturismo sostenible en Risaralda, facilitando el acceso a información confiable sobre destinos, rutas y servicios turísticos, y fortaleciendo la conexión entre turistas y socios locales del sector.
+Desarrollar y mantener una API robusta y segura que gestione la lógica de negocio del sistema **EcoAventura Risaralda**, facilite el acceso a datos confiables y permita la integración eficiente con el frontend de la plataforma.
 
 ---
 
 ## **Objetivos Específicos**
 
-- Fomentar el turismo sostenible y la conservación de los recursos naturales en Risaralda.
-- Crear un ecosistema digital donde turistas y empresarios del sector ecoturístico puedan interactuar.
-- Promover la oferta de servicios ecoturísticos mediante un directorio de socios comerciales.
-- Proporcionar información clara y confiable sobre rutas ecológicas, municipios y actividades turísticas.
-- Integrar herramientas interactivas que faciliten la toma de decisiones de los usuarios.
-- Corregir errores técnicos relacionados con la conexión y consumo de la API.
-- Mejorar y estabilizar las funcionalidades principales de la plataforma durante la fase de desarrollo.
+- Implementar la lógica de negocio del sistema mediante una arquitectura backend estructurada.
+- Diseñar y exponer servicios REST para el consumo de información desde el frontend.
+- Gestionar la persistencia de datos mediante una base de datos relacional.
+- Garantizar la correcta comunicación entre frontend y backend.
+- Corregir errores relacionados con la conexión, consumo y respuesta de la API.
+- Implementar validaciones, control de errores y manejo de excepciones.
+- Facilitar la escalabilidad y el mantenimiento del sistema mediante buenas prácticas de desarrollo.
+- Mantener la documentación técnica del backend actualizada dentro de este repositorio y en la Wiki del proyecto.
 
 ---
 
-# **Alcance del Proyecto**
+## **Alcance del Backend**
 
-El alcance del proyecto **Risaralda EcoAventura** comprende el desarrollo de una plataforma web interactiva con arquitectura frontend en React y backend en Laravel, que permita la visualización de destinos ecoturísticos, rutas ecológicas, información por municipios y un directorio de socios comerciales, incluyendo la integración de herramientas interactivas como mapas, el consumo de servicios REST, la gestión de una base de datos relacional, la corrección de errores en la comunicación entre frontend y backend, la implementación y mejora de funcionalidades clave del sistema, y la documentación técnica y funcional del proyecto en la Wiki.
-
----
-
-## Estado del Proyecto
-
-El proyecto **Risaralda EcoAventura** se encuentra actualmente en la **fase de desarrollo**. En esta etapa, el equipo se encuentra trabajando en la corrección de errores en la conexión entre el frontend y el backend, el ajuste del consumo de la API, la implementación y mejora de las funcionalidades principales, la realización de pruebas de funcionamiento y la actualización continua de la documentación técnica y funcional.
+El backend de **EcoAventura Risaralda** abarca el desarrollo y mantenimiento de una API REST construida en **Laravel**, responsable de la gestión de usuarios, destinos ecoturísticos, rutas ecológicas, municipios y socios comerciales. Incluye la definición de modelos, controladores, rutas y servicios, la conexión y administración de una base de datos **MySQL**, la implementación de validaciones y control de errores, la corrección de fallos en la comunicación con el frontend, la ejecución de pruebas funcionales y la documentación técnica correspondiente a esta capa del sistema.
 
 ---
 
-# **Stack Tecnológico**
+## **Estado del Proyecto**
 
-El proyecto **EcoAventura Risaralda** utiliza un stack tecnológico moderno basado en una arquitectura separada entre frontend y backend para facilitar el mantenimiento y la escalabilidad del sistema.
+El backend de **EcoAventura Risaralda** se encuentra actualmente en la **fase de desarrollo**. En esta etapa se están realizando ajustes en el consumo y exposición de la API, correcciones de errores de conexión, mejora de las funcionalidades existentes, pruebas de funcionamiento y actualización constante de la documentación técnica del repositorio.
 
-## Frontend
+---
 
-- React  
-- JavaScript (ES6+)  
-- HTML5  
-- CSS3  
-- Axios / Fetch API  
-
-## Backend
+## **Stack Tecnológico – Backend**
 
 - Laravel  
 - PHP  
-- MySQL 
+- MySQL  
 
-## Control de versiones y colaboración
+---
+
+## **Control de Versiones**
 
 - Git  
-- GitHub (repositorio y Wiki del proyecto)  
+- GitHub (repositorio Backend y Wiki del proyecto)
 
-## **Entorno de desarrollo**
+---
+
+## **Entorno de Desarrollo**
 
 - Visual Studio Code  
 - Composer  
-- Node.js y npm  
 - Postman  
 
-# **Despliegue (entorno local)**
+---
 
-- Servidor local (Apache / Laravel Artisan)  
-- Configuración mediante variables de entorno (.env) 
- 
-# **Despliegue (entorno producción)**
+## **Despliegue (Entorno Local)**
 
-(Se anotara la plataforma donde se desplegara el aplicativo mas adelante)
+- Servidor local mediante Laravel Artisan  
+- Configuración por medio de variables de entorno (`.env`)
 
 ---
+
+## **Despliegue (Entorno Producción)**
+
+La plataforma de despliegue será definida en etapas posteriores del proyecto.
+
+---
+
 
 # Equipo de desarrollo
 
