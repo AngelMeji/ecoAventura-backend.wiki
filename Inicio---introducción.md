@@ -1,58 +1,86 @@
-# Risaralda EcoAventura
+# **EcoAventura Risaralda**
 
-# Descripción General
-El proyecto consiste en el desarrollo de una plataforma digital interactiva para promover el ecoturismo en Risaralda, Colombia. Este sitio web conectará a turistas, viajeros y amantes de la naturaleza con experiencias auténticas en la región, brindando información detallada sobre destinos, rutas ecológicas, hospedajes y servicios turísticos sostenibles.
-La página estará diseñada con un enfoque en la experiencia del usuario (UX), asegurando navegación intuitiva, acceso rápido a la información y herramientas interactivas que faciliten la planificación de viajes ecológicos.
+# **Descripción del proyecto**
 
-# Objetivo (porque se creo)
-Fomentar el turismo sostenible y la conservación de los recursos naturales en Risaralda.
-Crear un ecosistema digital donde turistas y empresarios del sector puedan interactuar.
-Promover la oferta de servicios ecoturísticos a través de un directorio de socios comerciales.
-Ofrecer información confiable sobre rutas ecológicas, municipios y actividades en la región.
-Integrar herramientas interactivas como mapas y calificaciones para mejorar la toma de decisiones de los viajeros.
+El proyecto **EcoAventura Risaralda** consiste en el desarrollo de una plataforma web interactiva orientada a la promoción del ecoturismo sostenible en el departamento de Risaralda, Colombia. La plataforma busca conectar a turistas, viajeros y amantes de la naturaleza con experiencias auténticas de la región, ofreciendo información confiable y estructurada sobre destinos, rutas ecológicas, municipios y servicios turísticos sostenibles. El sitio web está diseñado con un enfoque centrado en la experiencia del usuario (UX), garantizando una navegación intuitiva, acceso rápido a la información y herramientas interactivas que faciliten la planificación de viajes ecológicos.
 
-# Estado del Proyecto
-nuestro proyecto de ecoturismo en Risaralda está en la fase de planificación y estructuración. Ya definimos los objetivos, funcionalidades principales y la estructura general de la plataforma. Actualmente, estamos organizando los módulos clave, como el mapa interactivo, el directorio de socios comerciales y las páginas de los municipios. El siguiente paso es definir el stack tecnológico y comenzar con los primeros prototipos de diseño para luego pasar al desarrollo.
+---
 
-# Stack Tecnológico
+# **Objetivo General**
 
-El proyecto **EcoAventura** utiliza un stack tecnológico moderno orientado al desarrollo de aplicaciones web, separando claramente el frontend y el backend para facilitar el mantenimiento y la escalabilidad.
+Desarrollar una plataforma web que promueva el ecoturismo sostenible en Risaralda, facilitando el acceso a información confiable sobre destinos, rutas y servicios turísticos, y fortaleciendo la conexión entre turistas y socios locales del sector.
+
+---
+
+## **Objetivos Específicos**
+
+- Fomentar el turismo sostenible y la conservación de los recursos naturales en Risaralda.
+- Crear un ecosistema digital donde turistas y empresarios del sector ecoturístico puedan interactuar.
+- Promover la oferta de servicios ecoturísticos mediante un directorio de socios comerciales.
+- Proporcionar información clara y confiable sobre rutas ecológicas, municipios y actividades turísticas.
+- Integrar herramientas interactivas que faciliten la toma de decisiones de los usuarios.
+- Corregir errores técnicos relacionados con la conexión y consumo de la API.
+- Mejorar y estabilizar las funcionalidades principales de la plataforma durante la fase de desarrollo.
+
+---
+
+# **Alcance del Proyecto**
+
+El alcance del proyecto **Risaralda EcoAventura** comprende el desarrollo de una plataforma web interactiva con arquitectura frontend en React y backend en Laravel, que permita la visualización de destinos ecoturísticos, rutas ecológicas, información por municipios y un directorio de socios comerciales, incluyendo la integración de herramientas interactivas como mapas, el consumo de servicios REST, la gestión de una base de datos relacional, la corrección de errores en la comunicación entre frontend y backend, la implementación y mejora de funcionalidades clave del sistema, y la documentación técnica y funcional del proyecto en la Wiki.
+
+---
+
+## Estado del Proyecto
+
+El proyecto **Risaralda EcoAventura** se encuentra actualmente en la **fase de desarrollo**. En esta etapa, el equipo se encuentra trabajando en la corrección de errores en la conexión entre el frontend y el backend, el ajuste del consumo de la API, la implementación y mejora de las funcionalidades principales, la realización de pruebas de funcionamiento y la actualización continua de la documentación técnica y funcional.
+
+---
+
+# **Stack Tecnológico**
+
+El proyecto **EcoAventura Risaralda** utiliza un stack tecnológico moderno basado en una arquitectura separada entre frontend y backend para facilitar el mantenimiento y la escalabilidad del sistema.
 
 ## Frontend
-- **React**: Biblioteca para la construcción de interfaces de usuario basadas en componentes.
-- **JavaScript (ES6+)**: Lenguaje principal para la lógica del cliente.
-- **HTML5**: Estructuración del contenido web.
-- **CSS3**: Estilización y diseño de la interfaz de usuario.
-- **Axios / Fetch API**: Consumo de servicios REST del backend.
+
+- React  
+- JavaScript (ES6+)  
+- HTML5  
+- CSS3  
+- Axios / Fetch API  
 
 ## Backend
-- **Laravel**: Framework PHP para la construcción de APIs REST y lógica de negocio.
-- **PHP**: Lenguaje de programación del lado del servidor.
-- **MySQL / MariaDB**: Sistema de gestión de bases de datos relacional.
-- **Eloquent ORM**: Manejo de base de datos mediante modelos.
+
+- Laravel  
+- PHP  
+- MySQL 
 
 ## Control de versiones y colaboración
-- **Git**: Control de versiones distribuido.
-- **GitHub**: Repositorios, gestión de ramas y documentación mediante Wiki.
 
-## Entorno de desarrollo
-- **Visual Studio Code**: Editor de código fuente.
-- **Composer**: Gestión de dependencias PHP.
-- **Node.js & npm**: Gestión de dependencias del frontend.
-- **Postman**: Pruebas y validación de endpoints de la API.
+- Git  
+- GitHub (repositorio y Wiki del proyecto)  
 
-## Despliegue (entorno local)
-- **Servidor local (Apache / Laravel Artisan)**  
-- **Configuración mediante variables de entorno (.env)**
+## **Entorno de desarrollo**
 
+- Visual Studio Code  
+- Composer  
+- Node.js y npm  
+- Postman  
 
-# Participantes (Nombre, Correo, Contacto)
+# **Despliegue (entorno local)**
 
-|Nombre                              |Correo                                            |Teléfono             |
-|------------------------------------|--------------------------------------------------|---------------------|
-|José Ángel Mejía Medina             |joseangelmejiamedina@gmail.com                    |+57 322 5602635      |
-|Carlos Daniel Taborda Garzon        |ctabordagarzon@gmail.com                          |+57 300 7971407      |
-|Maikel Tamayo García                |maikelfox8400@gmail.com                           |+57 323 4021020      |
-
-
+- Servidor local (Apache / Laravel Artisan)  
+- Configuración mediante variables de entorno (.env) 
  
+# **Despliegue (entorno producción)**
+
+(Se anotara la plataforma donde se desplegara el aplicativo mas adelante)
+
+---
+
+# Equipo de desarrollo
+
+| **Nombre**                     | **Correo**                             | **Teléfono**  | **Rol**
+|------------------------------|-------------------------------------|-----------------|----------|
+| José Ángel Mejía Medina      | joseangelmejiamedina@gmail.com       | +57 322 5602635 | Scrum master |
+| Carlos Daniel Taborda Garzón | ctabordagarzon@gmail.com             | +57 300 7971407 | Documentación |
+| Maikel Tamayo García         | maikelfox8400@gmail.com              | +57 323 4021020 | Front-end |
