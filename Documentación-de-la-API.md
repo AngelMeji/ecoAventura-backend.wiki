@@ -1,8 +1,7 @@
-# 📄 Documentación de la API - EcoAventura
+#  Documentación de la API - EcoAventura
 
-Esta documentación detalla los endpoints disponibles, los parámetros requeridos y los formatos de respuesta para interactuar con el backend de EcoAventura.
 
-## ⚙️ Configuración General
+##  Configuración General
 
 - **Base URL:** `http://localhost:8000/api`
 - **Headers Requeridos:**
@@ -12,7 +11,7 @@ Esta documentación detalla los endpoints disponibles, los parámetros requerido
 
 ---
 
-## 🔐 Autenticación
+##  Autenticación
 
 ### Registro de Usuario
 **POST** `/register`
@@ -45,14 +44,14 @@ Retorna la información del usuario autenticado.
 
 ---
 
-## 📂 Categorías
+##  Categorías
 
 ### Listar Categorías
 **GET** `/categories`
 
 ---
 
-## 🌲 Lugares (Places)
+##  Lugares (Places)
 
 ### Listar Lugares (Público)
 **GET** `/places`
@@ -68,7 +67,7 @@ Retorna la información del usuario autenticado.
 
 ---
 
-## 🤝 Socios (Partners)
+##  Socios (Partners)
 
 ### Mis Lugares
 **GET** `/partner/places` (Protegido - Rol Partner)
@@ -88,7 +87,7 @@ Retorna la información del usuario autenticado.
 
 ---
 
-## 🛡️ Administrador (Admin)
+##  Administrador (Admin)
 
 ### Gestión de Lugares
 **GET** `/admin/places` (Protegido - Rol Admin)
@@ -106,7 +105,7 @@ Permite ver todos los lugares sin importar su estado.
 
 ---
 
-## ⚠️ Códigos de Respuesta comunes
+##  Códigos de Respuesta comunes
 - `200 OK`: Petición exitosa.
 - `201 Created`: Recurso creado exitosamente.
 - `401 Unauthorized`: Token faltante o inválido.
