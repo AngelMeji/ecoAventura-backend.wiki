@@ -8,5 +8,5 @@ La API utiliza el formato **JSON** para el intercambio de información y sigue l
 
 ## URL base de la API
 
-En entorno local, la API se encuentra disponible en la siguiente URL:
+En entorno local, la API se encuentra disponible en la siguiente URL: http://localhost:8000/api
 
