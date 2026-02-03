@@ -13,7 +13,7 @@ Antes de comenzar, asegúrate de tener instalado lo siguiente en tu sistema:
 ##  Dependencias del Proyecto
 
 ### Núcleo (Core)
-- **Laravel 12.0**: Framework principal.
+- **Laravel 12.0+**: Framework principal.
 - **Sanctum**: Sistema de autenticación ligero para tokens API.
 - **Eloquent ORM**: Gestión de base de datos.
 
