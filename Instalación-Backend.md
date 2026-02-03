@@ -3,7 +3,7 @@
 Antes de comenzar, asegúrate de tener instalado lo siguiente en tu sistema:
 
 1.  **Git**: Para la gestión de versiones.
-2.  **PHP 8.2 o Superior**: Con las siguientes extensiones habilitadas: `bcmath`, `ctype`, `fileinfo`, `mbstring`, `openssl`, `pdo_sqlite`, `tokenizer`, `xml`.
+2.  **PHP 8.3.6 o Superior**: Con las siguientes extensiones habilitadas: `bcmath`, `ctype`, `fileinfo`, `mbstring`, `openssl`, `pdo_sqlite`, `tokenizer`, `xml`.
 3.  **Composer**: El gestor de dependencias de PHP.
 4.  **Node.js (LTS) & NPM**: Necesarios para el procesamiento de assets y automatización.
 5.  **SQLite / MySQL**: Motor de base de datos (por defecto el proyecto usa SQLite para facilitar el desarrollo).
