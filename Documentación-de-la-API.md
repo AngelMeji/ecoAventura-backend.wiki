@@ -214,6 +214,74 @@ Cambia el estado de una notificación a "leída".
 
 ---
 
+# Asistente Virtual EcoAventura (Gemini AI)
+
+El chatbot actúa como un guía turístico experto para cada lugar (destino) registrado en la plataforma. Utiliza la API de Gemini para generar respuestas dinámicas basadas en la información específica de cada sitio, incluyendo su descripción, ubicación, dificultad y las reseñas de otros usuarios.
+
+## Integración Técnica
+
+- **Motor de IA**: Google Gemini (`gemini-flash-latest`).
+- **Autenticación**: Requiere una `GEMINI_API_KEY` configurada en el archivo `.env`.
+- **Contexto**: El sistema inyecta automáticamente datos del lugar y reseñas recientes para que la IA responda con precisión.
+
+---
+
+## Endpoints
+
+### 1. Mensaje al Chatbot
+`POST /api/places/{id}/chat`
+
+Envía una pregunta o comentario al asistente virtual de un lugar específico.
+
+**Parámetros de URL:**
+- `id`: El ID del lugar (Place) sobre el cual se desea consultar.
+
+**Payload:**
+```json
+{
+    "message": "¿Cuál es la mejor época para visitar este lugar?"
+}
+```
+
+**Respuesta Exitosa:**
+```json
+{
+    "response": "La mejor temporada para visitar el Nevado del Ruiz es entre diciembre y marzo..."
+}
+```
+
+---
+
+## Comportamiento y Reglas del Bot
+
+El chatbot está configurado con instrucciones estrictas para garantizar la calidad del servicio:
+
+1.  **Enfoque Específico**: Solo responde preguntas sobre el lugar solicitado. No responderá sobre temas generales o lugares lejanos.
+2.  **Fuente de Verdad**: Prioriza los datos internos (ubicación, coordenadas, dificultad, duración).
+3.  **Honestidad**: Si el chatbot no tiene información suficiente o no sabe la respuesta, incluirá la frase: *"Si necesitas información más específica, contacta a un guía local."*
+4.  **Idioma**: Siempre responde en español.
+5.  **Personalidad**: Amigable, completo y profesional.
+
+---
+
+## Estructura del Contexto (Prompt)
+
+Para generar la respuesta, el backend construye un mensaje (prompt) que incluye:
+- Nombre y descripción del lugar.
+- Ubicación exacta y coordenadas.
+- Atributos técnicos: dificultad, duración, mejor temporada.
+- Categoría del destino.
+- Resumen de las últimas reseñas de usuarios (nombre, comentario y calificación).
+
+---
+
+## Errores Comunes del asistente
+
+- `500 API Key not configured`: Falta la llave de Gemini en el backend.
+- `502 Error communicating with AI service`: Problema de conexión o límite de cuota con Google.
+- `404 Not Found`: El ID del lugar no existe.
+
+---
 
 
 ##  Códigos de Respuesta comunes
