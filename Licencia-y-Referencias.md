@@ -1,4 +1,4 @@
-# Licencia y Referencias
+# Licencia y Referencias Tecnicas
 
 Esta sección describe la licencia bajo la cual se distribuye el proyecto **EcoAventura**, así como las principales referencias técnicas utilizadas durante su desarrollo.
 
@@ -6,7 +6,11 @@ Esta sección describe la licencia bajo la cual se distribuye el proyecto **EcoA
 
 ## Licencia del proyecto
 
-El proyecto **EcoAventura** se distribuye bajo la licencia **MIT**, la cual permite el uso, copia, modificación y distribución del software con fines académicos y de aprendizaje, siempre y cuando se mantenga el aviso de copyright y la licencia original.
+ **Licencia**: El proyecto está bajo la licencia [MIT](https://opensource.org/licenses/MIT) la cual permite el uso, copia, modificación y distribución del software con fines académicos y de aprendizaje, siempre y cuando se mantenga el aviso de copyright y la licencia original.
+- **Documentación Oficial**:
+  - [Laravel Documentation](https://laravel.com/docs)
+  - [Google Gemini API Reference](https://ai.google.dev/docs)
+  - [Sanctum Security Guide](https://laravel.com/docs/11.x/sanctum)
 
 Esta licencia fue seleccionada por su simplicidad y compatibilidad con proyectos de código abierto y entornos educativos.
 
@@ -31,6 +35,27 @@ Esta licencia fue seleccionada por su simplicidad y compatibilidad con proyectos
 - `laravel/framework`: Núcleo del sistema.
 - `laravel/sanctum`: Manejo de sesiones y tokens API.
 - `waad/laravel-profanity-filter`: Filtro de groserías para reseñas y nombres de lugares.
+
+---
+
+## Herramientas de desarrollo
+
+- **Composer**: Gestor de dependencias para proyectos PHP.
+- **Laravel Artisan**: Herramienta de línea de comandos para tareas de desarrollo y mantenimiento.
+- **Visual Studio Code**: Editor de código fuente.
+- **Postman**: Herramienta para pruebas y validación de endpoints de la API.
+- **Git**: Control de versiones distribuido.
+- **GitHub**: Repositorio del código fuente y documentación del proyecto.
+
+---
+
+## Entorno de ejecución
+
+- **Entorno local (localhost)**
+- Servidor local (XAMPP, Laragon o similar)
+- Configuración mediante variables de entorno (`.env`)
+
+---
 
 ### Desarrollo y Pruebas
 - `pestphp/pest`: framework de pruebas avanzado.
