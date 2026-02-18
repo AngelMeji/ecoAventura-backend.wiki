@@ -76,10 +76,10 @@ El backend estará disponible en `http://localhost:8000`.
 
 ---
 
-##  Conexión con el Frontend
+**IMPORTANTE:** Para que el backend funcione correctamente, debe tener el servidor del frontend en funcionamiento. 
 
-Recuerde que para que el frontend pueda consumir esta API, debe configurar la URL en el archivo `.env` del proyecto frontend como:
-`VITE_API_URL=http://localhost:8000/api`
+>  Las instrucciones detalladas para la instalación y configuración del servidor **frontend (React)** las puedes encontrar en la **Wiki del repositorio de Frontend** o en su correspondiente archivo `README.md`.
+
 
 ---
 *Documentación técnica del servidor de API - EcoAventura 2026*
