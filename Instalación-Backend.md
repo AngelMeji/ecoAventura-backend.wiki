@@ -1,6 +1,6 @@
 #  Guía de Instalación - Backend EcoAventura
 
-Siga estos pasos para configurar y ejecutar el servidor API de **EcoAventura** desarrollado en Laravel 11.
+Siga estos pasos para configurar y ejecutar el entorno de desarrollo del backend de EcoAventura.
 
 ---
 
