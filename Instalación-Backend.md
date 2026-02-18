@@ -40,7 +40,7 @@ php artisan key:generate
 ```
 
 ### 4. Configurar la Base de Datos
-Si usa **SQLite** (recomendado para desarrollo rápido):
+Si usa **SQL** (recomendado para desarrollo rápido y pensado para el proyecto):
 1. Asegúrese de que en su `.env` tenga: `DB_CONNECTION=sqlite`.
 2. Cree el archivo de base de datos (si no existe):
    - En Windows: `type nul > database/database.sqlite`
