@@ -1,76 +1,85 @@
+#  Guía de Instalación - Backend EcoAventura
+
+Siga estos pasos para configurar y ejecutar el servidor API de **EcoAventura** desarrollado en Laravel 11.
+
+---
+
 ##  Requisitos Previos
 
-Antes de comenzar, asegúrate de tener instalado lo siguiente en tu sistema:
-
-1.  **Git**: Para la gestión de versiones.
-2.  **PHP 8.3.6 o Superior**: Con las siguientes extensiones habilitadas: `bcmath`, `ctype`, `fileinfo`, `mbstring`, `openssl`, `pdo_sqlite`, `tokenizer`, `xml`.
-3.  **Composer**: El gestor de dependencias de PHP.
-4.  **Node.js (LTS) & NPM**: Necesarios para el procesamiento de assets y automatización.
-5.  **SQLite / MySQL**: Motor de base de datos (por defecto el proyecto usa SQLite para facilitar el desarrollo).
+Asegúrese de tener instalado en su sistema:
+- **PHP** (Versión 8.2 o superior recomendada)
+- **Composer** (Gestor de dependencias de PHP)
+- **SQLite** o **MySQL** (Base de datos)
+- **Git**
 
 ---
 
-##  Dependencias del Proyecto
+##  Pasos para la Instalación
 
-### Núcleo (Core)
-- **Laravel 12.0+**: Framework principal.
-- **Sanctum**: Sistema de autenticación ligero para tokens API.
-- **Eloquent ORM**: Gestión de base de datos.
-
-### Desarrollo y Testing
-- **Breeze**: Estructura básica de autenticación.
-- **Pest**: Framework de testing moderno y elegante.
-- **Concurrently**: Permite ejecutar el servidor y los logs simultáneamente.
-- **Sail**: Entorno Docker para Laravel (opcional).
-
----
-
-##  Instalación Paso a Paso
-
-Sigue este orden cronológico para un despliegue exitoso:
-
-### 1. Preparación del Entorno
-Clona el repositorio y entra en la carpeta:
+### 1. Clonar el Repositorio
+Vaya a la carpeta donde desea hospedar el backend y ejecute:
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/TU_USUARIO/ecoAventura-backend.git
 cd ecoAventura-backend
 ```
 
-### 2. Instalación Todo-en-Uno
-Hemos optimizado un comando que realiza la instalación de dependencias de PHP y JS, crea el archivo `.env`, genera claves y prepara la base de datos:
+### 2. Instalar Dependencias de PHP
+Ejecute el comando de Composer para instalar Laravel y sus librerías:
 ```bash
-composer setup
+composer install
 ```
 
-### 3. Enlace del Storage
-Es **fundamental** para poder visualizar las imágenes que suban los socios:
+### 3. Configuración del Archivo de Entorno
+Cree una copia del archivo de ejemplo y configure sus credenciales:
 ```bash
-php artisan storage:link
+cp .env.example .env
+```
+Luego, genere la clave de la aplicación:
+```bash
+php artisan key:generate
 ```
 
----
+### 4. Configurar la Base de Datos
+Si usa **SQLite** (recomendado para desarrollo rápido):
+1. Asegúrese de que en su `.env` tenga: `DB_CONNECTION=sqlite`.
+2. Cree el archivo de base de datos (si no existe):
+   - En Windows: `type nul > database/database.sqlite`
+   - En Linux/Mac: `touch database/database.sqlite`
 
-##  Comandos de Arranque
-
-Ofrecemos un flujo de trabajo optimizado para desarrolladores:
-
-###  Modo Desarrollo (Recomendado)
-Inicia el servidor, procesador de colas y visor de logs con un solo comando:
+### 5. Correr Migraciones y Seeders
+Cree las tablas de la base de datos e inserte los datos iniciales (categorías, etc.):
 ```bash
-composer dev
+php artisan migrate --seed
 ```
 
-###  Modo Servidor Simple
-Si solo necesitas la API activa:
+### 6. Configurar el API Key de Gemini (Opcional para Chatbot)
+En su archivo `.env`, añada su llave de Google Gemini para que el chatbot funcione:
+```env
+GEMINI_API_KEY=tu_clave_aqui
+```
+
+### 7. Iniciar el Servidor
+Ejecute el servidor local de desarrollo:
 ```bash
 php artisan serve
 ```
+El backend estará disponible en `http://localhost:8000`.
 
 ---
 
-##  Conectividad con el Frontend
+##  Comandos Útiles de Desarrollo
 
-La API está pre-configurada para integrarse sin fricciones:
+- `php artisan route:list`: Ver todos los endpoints disponibles.
+- `php artisan make:controller NombreController`: Crear un nuevo controlador.
+- `php artisan tinker`: Entorno interactivo para probar código PHP con la base de datos.
+- `php artisan storage:link`: Crea un enlace simbólico para que las imágenes subidas sean visibles.
 
-- **Base URL**: `http://localhost:8000/api`
-- **CORS Soportado**: `localhost:3000` (React) y `localhost:5173` (Vite).
+---
+
+##  Conexión con el Frontend
+
+Recuerde que para que el frontend pueda consumir esta API, debe configurar la URL en el archivo `.env` del proyecto frontend como:
+`VITE_API_URL=http://localhost:8000/api`
+
+---
+*Documentación técnica del servidor de API - EcoAventura 2026*
