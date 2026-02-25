@@ -1,10 +1,10 @@
 # Casos de Uso Backend
 
-Esta sección describe los principales casos de uso gestionados por el backend del proyecto **EcoAventura**, los cuales soportan las funcionalidades ofrecidas al usuario a través del frontend.
+Esta sección describe los principales casos de gestionados por el backend del proyecto **EcoAventura**, los cuales soportan las funcionalidades ofrecidas al usuario a través del frontend.
 
 ---
 
-## Casos de uso principales
+## Casos principales
 
 ### Autenticación de usuarios
 - Registrar usuarios en el sistema
