@@ -49,7 +49,7 @@ Si usa **SQL** (recomendado para desarrollo rápido y pensado para el proyecto):
 ### 5. Correr Migraciones y Seeders
 Cree las tablas de la base de datos e inserte los datos iniciales (categorías, etc.):
 ```bash
-php artisan migrate --seed
+php artisan migrate:fresh --seed
 ```
 
 ### 6. Configurar el API Key de Gemini (Opcional para Chatbot)
