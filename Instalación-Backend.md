@@ -41,12 +41,17 @@ php artisan key:generate
 
 ### 4. Configurar la Base de Datos
 Si usa **SQL** (recomendado para desarrollo rápido y pensado para el proyecto):
-1. Asegúrese de que en su `.env` tenga: `DB_CONNECTION=sqlite`.
+1. Asegúrese de que en su `.env` tenga: `DB_CONNECTION=mysql`.
 2. Cree el archivo de base de datos (si no existe):
-   - En Windows: `type nul > database/database.sqlite`
-   - En Linux/Mac: `touch database/database.sqlite`
+   - En Windows: `type nul > database/database.mysql`
+   - En Linux/Mac: `touch database/database.mysql`
 
 ### 5. Correr Migraciones y Seeders
+Crear la base de datos:
+```bash
+CREATE DATABASE tu_base_de_datos;
+```
+
 Cree las tablas de la base de datos e inserte los datos iniciales (categorías, etc.):
 ```bash
 php artisan migrate:fresh --seed
